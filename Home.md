@@ -1,8 +1,11 @@
 # ERP-Bike-Team-BinaryCoder  (HOME)
 ## Group Members 
    **Ihsan Muneer  (fa20-bse-095)**
+
    **Sufyan Azeem  (fa20-bse-112)**
+
    **Saim Hafeez   (fa20-bse-011)**
+
    **Awais Akhter  (fa20-bse-021)**
 
 [JIRA](https://ihsanmuneer.atlassian.net/jira/software/projects/EBTB/boards/3/backlog)
